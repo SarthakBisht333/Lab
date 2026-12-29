@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Website Navigation</title>
+  <style>
+    body {
+      font-family: "Times New Roman", Times, serif;
+      margin: 20px;
+    }
+
+    .nav-container {
+      border: 1px solid #000000;
+      padding: 8px;
+    }
+
+    .nav-header {
+      background-color: #d3d3d3;
+      text-align: center;
+      padding: 15px 0;
+      margin-bottom: 10px;
+      font-size: 16px;
+    }
+
+    .highlight {
+      color: #ff0000;
+    }
+
+    .nav-row {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .nav-row:last-child {
+      margin-bottom: 0;
+    }
+
+    .nav-row a {
+      text-decoration: none;
+      color: #2c3e50;
+      padding: 6px 8px;
+      font-size: 14px;
+      display: inline-block;
+    }
+
+    .primary-nav a {
+      background-color: #add8e6;
+    }
+
+    .secondary-nav a {
+      background-color: #90ee90;
+    }
+  </style>
+</head>
+<body>
+  <div class="nav-container">
+    <header class="nav-header">
+      My <span class="highlight">Website</span> Navigation
+    </header>
+
+    <nav class="nav-row primary-nav">
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Services</a>
+      <a href="#">Contact</a>
+    </nav>
+
+    <nav class="nav-row secondary-nav">
+      <a href="#">Dashboard</a>
+      <a href="#">Profile</a>
+      <a href="#">Messages</a>
+      <a href="#">Logout</a>
+    </nav>
+  </div>
+
+  <p>Sarthak Bisht <br>
+  CSE-DS-3 <br>
+  Admission No.: 2026B15410201</p>
+</body>
+</html>
